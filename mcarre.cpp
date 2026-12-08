@@ -30,6 +30,20 @@ void CCarre::Afficher()
 	cout << "Carre -> sx = " << sx << ", sy = " << sy << ", cote = " << cote << "\n";
 }
 
+int CCarre::Getsx()
+{
+	return sx;
+}
+
+int CCarre::Getsy()
+{
+	return sy;
+}
+
+int CCarre::GetCote()
+{
+	return cote;
+}
 
 int main()
 {
@@ -39,6 +53,8 @@ int main()
 	c1.Setsy(15);
 	c1.Setcote(25);
 	c1.Afficher();
+
+	cout << "Test des methodes Get : sx = " << c1.Getsx() << ", sy = " << c1.Getsy() << ", cote = " << c1.GetCote() << "\n";
 
 	return 0;
 }

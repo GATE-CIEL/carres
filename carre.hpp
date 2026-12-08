@@ -26,5 +26,14 @@ public:
 	// Entrée : Pas de paramètres
 	// Sortie : Ne renvoie rien
 	void Afficher();
+
+	// Fonction : retourne sx
+	int Getsx();
+
+	// Fonction : retourne sy
+	int Getsy();
+
+	// Fonction : retourne cote
+	int GetCote();
 };
 
