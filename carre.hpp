@@ -50,5 +50,9 @@ public:
 	// - saut : nombre de pixels de déplacement du carré
 	// Sortie : Aucune
 	void Deplacer(char direction, int saut);
+
+	// Surcharge de la méthode Deplacer
+	void Deplacer(int dx, int dy);
+
 };
 

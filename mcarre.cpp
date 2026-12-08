@@ -65,6 +65,12 @@ void CCarre::Deplacer(char direction, int saut)
 	}
 }
 
+void CCarre::Deplacer(int dx, int dy)
+{
+	sx += dx;
+	sy += dy;
+}
+
 int main()
 {
 	CCarre c1;
@@ -76,8 +82,10 @@ int main()
 
 	c1.Deplacer('n', 3);
 	c1.Deplacer('o', 10);
+	c1.Deplacer(10, -3);
 
 	cout << "Test des methodes GetX et Deplacer : sx = " << c1.Getsx() << ", sy = " << c1.Getsy() << ", cote = " << c1.GetCote() << "\n";
+	cout<<"Test de la surcharge : sx = " << c1.Getsx() << ", sy = " << c1.Getsy() << ", cote = " << c1.GetCote() << "\n";
 
 	return 0;
 }
