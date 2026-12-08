@@ -45,6 +45,26 @@ int CCarre::GetCote()
 	return cote;
 }
 
+void CCarre::Deplacer(char direction, int saut)
+{
+	if (direction == 'n')
+	{
+		Setsy(sy - saut);
+	}
+	if (direction == 'e')
+	{
+		Setsx(sx - saut);
+	}
+	if (direction == 's')
+	{
+		Setsy(sy + saut);
+	}
+	if (direction == 'o')
+	{
+		Setsx(sx + saut);
+	}
+}
+
 int main()
 {
 	CCarre c1;
@@ -54,7 +74,10 @@ int main()
 	c1.Setcote(25);
 	c1.Afficher();
 
-	cout << "Test des methodes Get : sx = " << c1.Getsx() << ", sy = " << c1.Getsy() << ", cote = " << c1.GetCote() << "\n";
+	c1.Deplacer('n', 3);
+	c1.Deplacer('o', 10);
+
+	cout << "Test des methodes GetX et Deplacer : sx = " << c1.Getsx() << ", sy = " << c1.Getsy() << ", cote = " << c1.GetCote() << "\n";
 
 	return 0;
 }
