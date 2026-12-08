@@ -8,74 +8,6 @@
 using namespace std;
 
 
-// Implémentation des méthodes
-
-void CCarre::Setsx(int sx1)
-{
-	sx = sx1;
-}
-
-void CCarre::Setsy(int sy1)
-{
-	sy = sy1;
-}
-
-void CCarre::Setcote(int cote1)
-{
-	cote = cote1;
-}
-
-void CCarre::Afficher()
-{
-	cout << "Carre -> sx = " << sx << ", sy = " << sy << ", cote = " << cote << "\n";
-}
-
-int CCarre::Getsx()
-{
-	return sx;
-}
-
-int CCarre::Getsy()
-{
-	return sy;
-}
-
-int CCarre::GetCote()
-{
-	return cote;
-}
-
-void CCarre::Deplacer(char direction, int saut)
-{
-	// Conditions
-	if (direction == 'n')			// nord
-	{
-		Setsy(sy - saut);			// soustraction de la valeur sur l'axe y
-	}
-	if (direction == 'e')			// est
-	{
-		Setsx(sx - saut);			// soustraction de la valeur sur l'axe x
-	}
-	if (direction == 's')			// sud
-	{
-		Setsy(sy + saut);			// addition de la valeur sur l'axe y
-	}
-	if (direction == 'o')			// ouest
-	{
-		Setsx(sx + saut);			// addition de la valeur sur l'	axe x
-	}
-}
-
-void CCarre::Deplacer(int dx, int dy)
-{
-	// Ajout des valeurs aux coordonnées de départ
-	sx += dx;
-	sy += dy;
-}
-
-
-
-
 int main()
 {
 	CCarre c1;
@@ -94,6 +26,16 @@ int main()
 	{
 		cout << "Carre " << i << " : sx = " << tab[i].Getsx() << ", sy = " << tab[i].Getsy() << ", cote = " << tab[i].GetCote() << "\n";
 	}
+
+	// Test du constructeur par défaut
+	cout << "Test du constructeur par defaut\n";
+	CCarre cDefault;
+	cDefault.Afficher();
+
+	// Test du contructeur paramétré
+	cout << "Test du contructeur parametre\n";
+	CCarre cParametre(20,20,20);
+	cParametre.Afficher();
 
 	// Définition de la variable de test
 	c1.Setsx(10);

@@ -1,3 +1,7 @@
+// Nom : carre.hpp
+// Date : 08/12/2026
+// Auteur : Ambroise Gaté
+
 #pragma once
 
 class CCarre {
@@ -8,6 +12,18 @@ private:
 	int cote;
 
 public:
+	// Constructeur par défaut
+	// Fonction : Initialise un carré avec des valeurs pas défaut
+	// Entrée : Aucun
+	// Sortie : Aucune
+	CCarre();
+
+	// Constructeur paramétré
+	// Fonction : initialise un carré avec des valeurs définies
+	// Entrées : les valeurs à attribuer
+	// Sortie : Aucune
+	CCarre(int sx, int sy, int cote);
+
 	// Fonction : Affecte une nouvelle valeur à sx
 	// Entrée : La nouvelle valeur souhaitée 
 	// Sortie : Aucune
