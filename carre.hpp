@@ -2,6 +2,7 @@
 
 class CCarre {
 private:
+	// Coordonnées entières
 	int sx;
 	int sy; 
 	int cote;
